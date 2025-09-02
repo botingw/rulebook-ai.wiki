@@ -15,13 +15,13 @@
 ## Rate a ruleset
 
 - **light-spec**  
-  – Rating Poll: [link](https://github.com/botingw/rulebook-ai/discussions/33)  
+  – [Rating Poll:](https://github.com/botingw/rulebook-ai/discussions/33)  
 
 - **medium-spec**  
-  – Rating Poll: [link](https://github.com/botingw/rulebook-ai/discussions/34)  
+  – [Rating Poll:](https://github.com/botingw/rulebook-ai/discussions/34)  
 
 - **heavy-spec**  
-  – Rating Poll: [link](https://github.com/botingw/rulebook-ai/discussions/35)
+  – [Rating Poll:](https://github.com/botingw/rulebook-ai/discussions/35)
 
 - **no_memory_interation_rules**
   – Rating Poll: [link](https://github.com/botingw/rulebook-ai/discussions/36)
