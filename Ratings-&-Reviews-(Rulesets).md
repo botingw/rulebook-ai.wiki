@@ -25,7 +25,7 @@
 - **heavy-spec**  
   – [Rating Poll](https://github.com/botingw/rulebook-ai/discussions/35)
 
-- **no_memory_interation_rules**
+- **no_memory_interation_rules**  
   – [Rating Poll](https://github.com/botingw/rulebook-ai/discussions/36)
 
 ## What to include in your comment
