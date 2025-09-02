@@ -2,7 +2,7 @@
 
 1) Open the ruleset’s **Rating Poll** (link below).
 2) Click a **1–5** option to cast your vote.
-3) **Comment** in the same thread with *why* you chose that rating.
+3) (Optional) **Comment** in the same thread with *why* you chose that rating.
 
 ## How to see the current rating (poll results)
 
