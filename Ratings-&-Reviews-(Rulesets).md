@@ -10,7 +10,7 @@
 - You can see results **without voting**. Anyone with read access to the repo can view poll results.
 - Tip: refresh the page if you’ve just voted and don’t see the updated tally.
 
-<img width="885" height="335" alt="Screenshot 2025-09-02 at 12 23 09 PM" src="https://github.com/user-attachments/assets/4d408e5a-a5b1-4fe4-81ea-8f5ba7c2fa1a" />
+<img width="885" height="335" alt="show-how-to-show-rate-result" src="https://github.com/user-attachments/assets/4d408e5a-a5b1-4fe4-81ea-8f5ba7c2fa1a" />
 
 > This page is the canonical guide. If we change the system (e.g., move to Google Forms), links here will update.
 
