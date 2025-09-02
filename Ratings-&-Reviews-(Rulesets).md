@@ -8,14 +8,17 @@
 ## Rate a ruleset
 
 - **light-spec**  
-  – Rating Poll: <PASTE_DISCUSSION_POLL_URL>  
+  – Rating Poll: [link](https://github.com/botingw/rulebook-ai/discussions/33)  
   – Read reviews: open the poll and scroll comments.
 
 - **medium-spec**  
-  – Rating Poll: <URL>  
+  – Rating Poll: [link](https://github.com/botingw/rulebook-ai/discussions/34)  
 
 - **heavy-spec**  
-  – Rating Poll: <URL>
+  – Rating Poll: [link](https://github.com/botingw/rulebook-ai/discussions/35)
+
+- **no_memory_interation_rules**
+  – Rating Poll: [link](https://github.com/botingw/rulebook-ai/discussions/36)
 
 ## What to include in your comment
 - Context (IDE/workflow, project size)
