@@ -6,7 +6,7 @@
 
 ## How to see the current rating (poll results)
 
-- Open the ruleset’s **Rating Poll**, then click **Show results** (like the below image).
+- Open the ruleset’s **Rating Poll** (link below), then click **Show results** (like the below image).
 - You can see results **without voting**. Anyone with read access to the repo can view poll results.
 - Tip: refresh the page if you’ve just voted and don’t see the updated tally.
 
